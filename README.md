@@ -8,6 +8,6 @@ I’m a *software engineer* exploring the intersection of tech, automation, and 
  
 **📫 Curious?**
 
-- Check my [website](https://simlf.notion.site/portfolio)
+- Check my [website](https://simonlefourn.fr)
 
 	
